@@ -436,9 +436,11 @@
     "Wd74kPg1h4An",
     "MwgtkRL8U8TB",
     "90tS3Ek4HVyd",
-    "2t6PzoubQVrI"
+    "2t6PzoubQVrI",
+    "or0xzQrRKb6w",
+    "wFau99heLIyd"
   ],
-  "totalPageviews": 414,
+  "totalPageviews": 416,
   "pageviewsByPage": {
     "index.html": 92,
     "verifactu-studio.html": 11,
@@ -446,7 +448,7 @@
     "directorio-guias.html": 28,
     "ki-text-vermenschlichen-chatgpt-wasserzeichen-entfernen.html": 6,
     "remove-made-with-ai-label-instagram-tiktok-c2pa.html": 7,
-    "remove-chatgpt-watermarks-invisible-characters-u202f.html": 23,
+    "remove-chatgpt-watermarks-invisible-characters-u202f.html": 25,
     "e-rechnung-pflicht-deutschland-xrechnung-zugferd-generator.html": 6,
     "quitar-etiqueta-hecho-con-ia-instagram-tiktok-fotos.html": 8,
     "humanizar-texto-chatgpt-remover-marcas-ia-gratis.html": 7,
@@ -480,5 +482,5 @@
   "jsErrors": [],
   "userBugReports": [],
   "autoHeals": [],
-  "lastDoctorRun": "2026-11-29T05:21:45.459Z"
+  "lastDoctorRun": "2026-11-29T14:57:54.719Z"
 }
