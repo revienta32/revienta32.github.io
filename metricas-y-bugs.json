@@ -447,13 +447,15 @@
     "7wojCnJRXO4N",
     "6PE82uDenjRm",
     "abnGPFC3IwD8",
-    "4iOlBUq86KP1"
+    "4iOlBUq86KP1",
+    "feilvJLf4pvF",
+    "Ae7zbcCQBS1F"
   ],
-  "totalPageviews": 425,
+  "totalPageviews": 427,
   "pageviewsByPage": {
     "index.html": 92,
     "verifactu-studio.html": 12,
-    "clean-ai-studio.html": 113,
+    "clean-ai-studio.html": 114,
     "directorio-guias.html": 29,
     "ki-text-vermenschlichen-chatgpt-wasserzeichen-entfernen.html": 6,
     "remove-made-with-ai-label-instagram-tiktok-c2pa.html": 7,
@@ -466,7 +468,7 @@
     "c2pa-metadata-remover-ai-scrubber.html": 4,
     "detectar-y-eliminar-espacios-invisibles-chatgpt-u202f.html": 5,
     "humanizar-texto-ia-indetectable-turnitin-gratis.html": 6,
-    "humanize-ai-text-bypass-turnitin-gptzero-free.html": 35,
+    "humanize-ai-text-bypass-turnitin-gptzero-free.html": 36,
     "strip-comfyui-midjourney-dalle-metadata-png-jpeg.html": 10,
     "midjourney-v6-flux-c2pa-metadata-remover.html": 7,
     "adobe-stock-shutterstock-c2pa-ai-rejection-fix.html": 5,
@@ -491,5 +493,5 @@
   "jsErrors": [],
   "userBugReports": [],
   "autoHeals": [],
-  "lastDoctorRun": "2026-12-05T15:07:52.757Z"
+  "lastDoctorRun": "2026-12-05T23:46:22.883Z"
 }
