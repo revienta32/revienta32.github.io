@@ -453,9 +453,12 @@
     "HETrXJqr7AAa",
     "GTbOlXlcHSRb",
     "BgFy15p5SNUI",
-    "ycYGrVfYOgfX"
+    "ycYGrVfYOgfX",
+    "m8kDlzkjnVel",
+    "qCfDBx4oWOuP",
+    "0MyrRTDa5zJI"
   ],
-  "totalPageviews": 431,
+  "totalPageviews": 434,
   "pageviewsByPage": {
     "index.html": 92,
     "verifactu-studio.html": 12,
@@ -465,12 +468,12 @@
     "remove-made-with-ai-label-instagram-tiktok-c2pa.html": 7,
     "remove-chatgpt-watermarks-invisible-characters-u202f.html": 27,
     "e-rechnung-pflicht-deutschland-xrechnung-zugferd-generator.html": 6,
-    "quitar-etiqueta-hecho-con-ia-instagram-tiktok-fotos.html": 9,
+    "quitar-etiqueta-hecho-con-ia-instagram-tiktok-fotos.html": 10,
     "humanizar-texto-chatgpt-remover-marcas-ia-gratis.html": 7,
     "ki-metadaten-c2pa-entfernen-kostenlos.html": 15,
     "quitar-metadatos-ia-c2pa-exif-fotos-texto.html": 4,
     "c2pa-metadata-remover-ai-scrubber.html": 4,
-    "detectar-y-eliminar-espacios-invisibles-chatgpt-u202f.html": 5,
+    "detectar-y-eliminar-espacios-invisibles-chatgpt-u202f.html": 6,
     "humanizar-texto-ia-indetectable-turnitin-gratis.html": 6,
     "humanize-ai-text-bypass-turnitin-gptzero-free.html": 36,
     "strip-comfyui-midjourney-dalle-metadata-png-jpeg.html": 10,
@@ -484,7 +487,7 @@
     "undetectable-ai-alternative-free.html": 1,
     "how-to-remove-c2pa-midjourney-v6-sora-video.html": 1,
     "free-c2pa-chatgpt-watermark-inspector-online.html": 1,
-    "humaniser-texte-ia-chatgpt-indetectable-gratuit.html": 1,
+    "humaniser-texte-ia-chatgpt-indetectable-gratuit.html": 2,
     "ai-influencer-agency-anti-shadowban-instagram-fanvue-c2pa.html": 1,
     "gestor-renta-ia.html": 3
   },
@@ -497,5 +500,5 @@
   "jsErrors": [],
   "userBugReports": [],
   "autoHeals": [],
-  "lastDoctorRun": "2026-12-07T18:43:34.542Z"
+  "lastDoctorRun": "2026-12-08T09:38:26.021Z"
 }
