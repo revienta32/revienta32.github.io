@@ -461,11 +461,12 @@
     "x6kSkXEcQ9Gc",
     "KKQFAXI4MVpt",
     "FRhgmlfRkLHY",
-    "6kcdAx6R0veB"
+    "6kcdAx6R0veB",
+    "d5719qGHhwDp"
   ],
-  "totalPageviews": 439,
+  "totalPageviews": 440,
   "pageviewsByPage": {
-    "index.html": 93,
+    "index.html": 94,
     "verifactu-studio.html": 12,
     "clean-ai-studio.html": 119,
     "directorio-guias.html": 29,
@@ -505,5 +506,5 @@
   "jsErrors": [],
   "userBugReports": [],
   "autoHeals": [],
-  "lastDoctorRun": "2026-12-11T13:27:19.872Z"
+  "lastDoctorRun": "2026-12-12T09:07:54.606Z"
 }
