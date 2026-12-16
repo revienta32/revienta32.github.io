@@ -482,13 +482,14 @@
     "iSRyQec5sHcW",
     "OK38jSycd1JZ",
     "AgMyXNBNCMx0",
-    "dWMumY3239hx"
+    "dWMumY3239hx",
+    "XE59qdlhR5dH"
   ],
-  "totalPageviews": 460,
+  "totalPageviews": 461,
   "pageviewsByPage": {
     "index.html": 95,
     "verifactu-studio.html": 12,
-    "clean-ai-studio.html": 121,
+    "clean-ai-studio.html": 122,
     "directorio-guias.html": 29,
     "ki-text-vermenschlichen-chatgpt-wasserzeichen-entfernen.html": 6,
     "remove-made-with-ai-label-instagram-tiktok-c2pa.html": 7,
@@ -536,5 +537,5 @@
   "jsErrors": [],
   "userBugReports": [],
   "autoHeals": [],
-  "lastDoctorRun": "2026-12-16T08:20:48.315Z"
+  "lastDoctorRun": "2026-12-16T20:43:45.582Z"
 }
